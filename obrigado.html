@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Pagamento aprovado · Kit Reta Final</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#5f5e58;--ac:#0d6b4f;--ac2:#e8f3ee;--line:#e4e1d8;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141413;--fg:#f2f0ea;--mut:#a9a69c;--ac:#4cc49a;--ac2:#1d2b25;--line:#2c2b28;--card:#1b1b19}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:620px;margin:0 auto;padding:48px 16px}
+.ok{display:inline-block;background:var(--ac2);color:var(--ac);font-weight:700;padding:6px 12px;border-radius:99px;font-size:15px}
+h1{font-size:clamp(26px,6vw,36px);line-height:1.15;margin:16px 0 10px}
+p{color:var(--mut)}
+.btn{display:block;text-align:center;background:var(--ac);color:#fff;text-decoration:none;font-weight:800;font-size:19px;padding:18px 22px;border-radius:14px;margin:22px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-top:22px}
+.card li{margin:0 0 6px}
+.small{font-size:14px;color:var(--mut)}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-223KR63TS8"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-223KR63TS8',{page_title:'Kit Reta Final · Obrigado'});
+(function(){
+  var q=new URLSearchParams(location.search);
+  var kit=(q.get('k')||'').replace(/[^a-z]/g,'');
+  var sid=(q.get('s')||'').replace(/[^A-Za-z0-9_]/g,'').slice(0,120);
+  var precos={alepa:19.90,gaspar:19.90,combo:29.90};
+  var nomes={alepa:'Kit Reta Final ALEPA',gaspar:'Kit Reta Final Gaspar Vianna',combo:'Combo Kit Reta Final'};
+  var valor=precos[kit]||0;
+  var chave='lb_compra_'+(sid||kit);
+  var ja=false; try{ja=!!localStorage.getItem(chave);}catch(e){}
+  if(valor && !ja){
+    gtag('event','purchase',{transaction_id:sid||('sem-id-'+kit),value:valor,currency:'BRL',items:[{item_id:kit,item_name:nomes[kit],price:valor,quantity:1}]});
+    try{localStorage.setItem(chave,'1');}catch(e){}
+  }
+  window.__kit={kit:kit,nome:nomes[kit]||'seu kit'};
+})();
+</script>
+</head>
+<body>
+<div class="w">
+<span class="ok">Pagamento aprovado</span>
+<h1>Pronto! Seu <span id="nome">kit</span> está liberado.</h1>
+<p>Toque no botão para abrir a pasta com todos os PDFs. O mesmo link também chegou no seu e-mail, junto com o recibo.</p>
+<a class="btn" id="baixar" href="#">Baixar meu kit agora</a>
+<p class="small" id="auto">Abrindo a pasta em 5 segundos...</p>
+<div class="card">
+<strong>Como estudar com o kit até 13/12</strong>
+<ul>
+<li>Faça 1 simulado por vez, no tempo da prova, sem consulta.</li>
+<li>Corrija pelo gabarito e anote o assunto de cada erro.</li>
+<li>Na véspera, revise só os assuntos que você errou.</li>
+</ul>
+</div>
+<p class="small">Achou erro no gabarito? Responda o e-mail do recibo: a gente corrige, a pasta recebe a versão nova e devolvemos o valor.</p>
+</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search);
+  var d=(q.get('d')||'').replace(/[^A-Za-z0-9_-]/g,'');
+  var url=d?('https://drive.google.com/drive/folders/'+d):'';
+  document.getElementById('nome').textContent=window.__kit.nome;
+  var b=document.getElementById('baixar');
+  if(url){
+    b.href=url;
+    b.addEventListener('click',function(){ if(window.gtag) gtag('event','file_download',{kit:window.__kit.kit}); });
+    setTimeout(function(){ location.href=url; },5000);
+  }else{
+    b.textContent='Abra o link do download no seu e-mail';
+    b.removeAttribute('href');
+    document.getElementById('auto').textContent='';
+  }
+})();
+</script>
+</body>
+</html>
