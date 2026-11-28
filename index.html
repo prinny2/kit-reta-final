@@ -20,6 +20,24 @@ h1{font-size:clamp(28px,6vw,40px);line-height:1.15;margin:14px 0 10px}p.lead{col
 .combo{border:2px solid var(--ac);background:var(--ac2)}.small{font-size:14px;color:var(--mut)}
 section{margin:34px 0}h3{font-size:20px;margin:0 0 8px}footer{padding:30px 0 50px;font-size:14px;color:var(--mut);border-top:1px solid var(--line);margin-top:40px}
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-223KR63TS8"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-223KR63TS8',{page_title:'Kit Reta Final'});
+(function(){
+  var p=new URLSearchParams(location.search);
+  var ref=[p.get('utm_source'),p.get('utm_campaign'),p.get('utm_content')].filter(Boolean).join('_').replace(/[^A-Za-z0-9_-]/g,'').slice(0,190)||'direto';
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a'); if(!a) return;
+    var h=a.getAttribute('href')||'';
+    if(h.indexOf('buy.stripe.com')>-1){
+      var kit=h.indexOf('8x2eVf2Xda6W80Y8dyf3a07')>-1?'alepa':(h.indexOf('00wfZj7dtcf46WUeBWf3a08')>-1?'gaspar':'combo');
+      gtag('event','begin_checkout',{items:[{item_id:kit,item_name:'Kit Reta Final '+kit}],origem:ref});
+      var u=new URL(h); u.searchParams.set('client_reference_id',kit+'_'+ref); a.setAttribute('href',u.toString());
+    } else if(h.indexOf('amostra')>-1){ gtag('event','generate_lead',{lead_source:'amostra',origem:ref}); }
+  },true);
+})();
+</script>
 </head>
 <body>
 <div class="w">
@@ -60,7 +78,7 @@ section{margin:34px 0}h3{font-size:20px;margin:0 0 8px}footer{padding:30px 0 50p
 <section><h3>Quem fez</h3><p>Sou Vinícius, de Belém, e também vou fazer essas provas. Montei os simulados para treinar: as questões são inéditas, elaboradas com IA e conferidas por mim na lei. Não são da banca nem do órgão.</p></section>
 <section><h3>E se eu achar erro?</h3><p>Se achar erro no gabarito, responda na conversa em que recebeu o kit: eu corrijo, te mando a versão nova e devolvo o valor que você pagou.</p></section>
 
-<footer>Material de estudo autoral. Não tem vínculo com a CETAP, a Consulplan, a ALEPA ou a Fundação Hospital de Clínicas Gaspar Vianna.</footer>
+<footer>Material de estudo autoral. Não tem vínculo com a CETAP, a Consulplan, a ALEPA ou a Fundação Hospital de Clínicas Gaspar Vianna.<br>Usamos o Google Analytics para contar visitas e cliques, sem identificar você.</footer>
 </div>
 </body>
 </html>
