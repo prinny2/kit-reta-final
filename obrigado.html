@@ -43,7 +43,7 @@ gtag('js',new Date());gtag('config','G-223KR63TS8',{page_title:'Kit Reta Final �
 <div class="w">
 <span class="ok">Pagamento aprovado</span>
 <h1>Pronto! Seu <span id="nome">kit</span> está liberado.</h1>
-<p>Toque no botão para abrir a pasta com todos os PDFs. O mesmo link também chegou no seu e-mail, junto com o recibo.</p>
+<p>Toque no botão para abrir a pasta com todos os PDFs. Baixe agora ou salve este link: a pasta é sua. O recibo chega no seu e-mail.</p>
 <a class="btn" id="baixar" href="#">Baixar meu kit agora</a>
 <p class="small" id="auto">Abrindo a pasta em 5 segundos...</p>
 <div class="card">
@@ -68,7 +68,7 @@ gtag('js',new Date());gtag('config','G-223KR63TS8',{page_title:'Kit Reta Final �
     b.addEventListener('click',function(){ if(window.gtag) gtag('event','file_download',{kit:window.__kit.kit}); });
     setTimeout(function(){ location.href=url; },5000);
   }else{
-    b.textContent='Abra o link do download no seu e-mail';
+    b.textContent='Responda o e-mail do recibo que a gente manda o link';
     b.removeAttribute('href');
     document.getElementById('auto').textContent='';
   }
