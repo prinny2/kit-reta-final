@@ -5,6 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kit Reta Final: simulados independentes para a ALEPA e a Gaspar Vianna 2026</title>
 <meta name="description" content="Simulados inéditos no formato da CETAP (ALEPA) e da Consulplan (Gaspar Vianna), com gabarito comentado por lei e artigo. Prova em 13/12/2026. R$ 19,90 cada, com download na hora.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://prinny2.github.io/kit-reta-final/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Kit Reta Final">
+<meta property="og:title" content="Kit Reta Final: simulados para a ALEPA e a Gaspar Vianna">
+<meta property="og:description" content="Simulados inéditos no formato da banca, com gabarito comentado. Prova em 13/12/2026. R$ 19,90 cada, com download na hora.">
+<meta property="og:url" content="https://prinny2.github.io/kit-reta-final/">
+<meta property="og:image" content="https://prinny2.github.io/kit-reta-final/img/index-og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kits Reta Final da ALEPA e da Gaspar Vianna, R$ 19,90 cada">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kit Reta Final: simulados para a ALEPA e a Gaspar Vianna">
+<meta name="twitter:description" content="Simulados inéditos no formato da banca, com gabarito comentado. Prova em 13/12/2026. R$ 19,90 cada, com download na hora.">
+<meta name="twitter:image" content="https://prinny2.github.io/kit-reta-final/img/index-og.jpg">
 <style>
 :root{--bg:#fbfaf7;--fg:#1d1d1b;--mut:#5f5e58;--ac:#0d6b4f;--ac2:#e8f3ee;--line:#e4e1d8;--card:#fff}
 @media (prefers-color-scheme:dark){:root{--bg:#141413;--fg:#f2f0ea;--mut:#a9a69c;--ac:#4cc49a;--ac2:#1d2b25;--line:#2c2b28;--card:#1b1b19}}
@@ -22,6 +42,18 @@ section{margin:34px 0}h3{font-size:20px;margin:0 0 8px}footer{padding:30px 0 50p
 .aviso{font-size:14px;color:var(--fg);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ac);border-radius:10px;padding:10px 12px;margin:12px 0 0}
 .legal{font-size:15px;color:var(--mut)}.legal h3{color:var(--fg)}.legal ul{padding-left:18px;margin:8px 0}.legal li{margin:0 0 6px}
 footer a,.legal a{color:var(--ac);overflow-wrap:anywhere}footer p{margin:0 0 8px}
+
+.thumb{width:100%;height:auto;border-radius:12px;margin:0 0 12px;display:block;border:1px solid var(--line)}
+.ver{display:inline-block;margin:12px 0 0;font-weight:700;color:var(--ac);text-decoration:none}
+.buybar{display:none}
+@media(max-width:639px){
+body{padding-bottom:96px}
+.buybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));gap:12px;align-items:center;box-shadow:0 -8px 24px rgba(0,0,0,.10)}
+.buybar .price{font-size:18px;white-space:nowrap}
+.buybar .btn{flex:1;text-align:center;padding:12px 16px}
+.buybar.dois{flex-wrap:wrap;gap:8px}
+.buybar.dois .btn{flex:1 1 140px;font-size:15px;padding:12px 10px}
+}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-223KR63TS8"></script>
 <script>
@@ -45,7 +77,7 @@ gtag('js',new Date());gtag('config','G-223KR63TS8',{page_title:'Kit Reta Final'}
 <body>
 <div class="w">
 <header>
-<span class="tag">Prova em 13/12/2026</span>
+<span class="tag">Prova em 13/12/2026<span id="faltam"></span></span>
 <h1>Kit Reta Final: simulados para a ALEPA e a Gaspar Vianna</h1>
 <p class="lead">As duas provas são no mesmo dia, 13/12/2026. Simulados inéditos no formato da banca, com gabarito comentado pela lei e pelo artigo de cada questão.</p>
 <a class="btn" href="#kits">Ver os kits</a>
@@ -54,16 +86,20 @@ gtag('js',new Date());gtag('config','G-223KR63TS8',{page_title:'Kit Reta Final'}
 
 <div class="grid" id="kits">
 <div class="card">
+<a href="alepa.html"><img class="thumb" src="img/alepa-capa.jpg" alt="Páginas do Kit Reta Final ALEPA: simulado, gabarito com lei e artigo e Raio-X da prova" width="1200" height="800"></a>
 <h2>Kit ALEPA (Assistência Administrativa, CETAP)</h2>
 <div class="price">R$ 19,90</div>
 <ul><li>8 simulados de 50 questões (400 no total) no formato da CETAP</li><li>Gabarito comentado com lei e artigo</li><li>Raio-X dos assuntos que mais apareceram na CETAP</li><li>O que mudou nas leis até 28/09/2026</li></ul>
 <a class="btn" href="https://buy.stripe.com/aFa4gs8sa9Cd56Nf0G18c03">Comprar no Pix ou cartão</a>
+<a class="ver" href="alepa.html">Ver por dentro</a>
 </div>
 <div class="card">
+<a href="gaspar.html"><img class="thumb" src="img/gaspar-capa.jpg" alt="Páginas do Kit Reta Final Gaspar Vianna: simulado, gabarito comentado e caderno de treino" width="1200" height="800"></a>
 <h2>Kit Gaspar Vianna (Aux. Administrativo, Consulplan)</h2>
 <div class="price">R$ 19,90</div>
 <ul><li>3 simulados de 50 questões na distribuição do edital</li><li>Gabarito comentado</li><li>Caderno bônus com mais 469 questões</li></ul>
 <a class="btn" href="https://buy.stripe.com/14AaEQgYGdSt8iZcSy18c04">Comprar no Pix ou cartão</a>
+<a class="ver" href="gaspar.html">Ver por dentro</a>
 </div>
 <div class="card">
 <h2>Quer ver antes?</h2>
@@ -80,5 +116,10 @@ gtag('js',new Date());gtag('config','G-223KR63TS8',{page_title:'Kit Reta Final'}
 <section class="legal" id="termos"><h3>Termos</h3><ul><li>É um produto digital: arquivos em PDF entregues por download depois do pagamento aprovado.</li><li>Uso pessoal: não é permitido revender, compartilhar ou publicar o material.</li><li>É material de treino. Não há garantia de aprovação nem de que as questões da prova serão iguais às do kit.</li><li>As questões são inéditas e não foram feitas pela banca nem pelo órgão.</li></ul></section>
 <footer><p><strong>Material de estudo independente. Não somos afiliados à ALEPA, à Fundação Hospital de Clínicas Gaspar Vianna, ao Governo do Pará nem às bancas CETAP e Consulplan.</strong></p><p>Vendido por ResonAnza · CNPJ 67.046.121/0001-45 · <a href="https://resonanza.com.br/">resonanza.com.br</a><br>Contato: <a href="mailto:contato@resonanza.com.br">contato@resonanza.com.br</a> · WhatsApp <a href="https://wa.me/5591992875776">+55 91 99287-5776</a> · Belém/PA</p><p>O pagamento é feito pela Stripe, na conta LeadCare: é esse o nome que aparece na tela de pagamento e no recibo.<br><a href="#reembolso">Política de reembolso</a> · <a href="#termos">Termos</a> · Usamos o Google Analytics para contar visitas e cliques, sem identificar você.</p></footer>
 </div>
+<div class="buybar dois" role="region" aria-label="Comprar os kits">
+<a class="btn" href="https://buy.stripe.com/aFa4gs8sa9Cd56Nf0G18c03">ALEPA · R$ 19,90</a>
+<a class="btn" href="https://buy.stripe.com/14AaEQgYGdSt8iZcSy18c04">Gaspar · R$ 19,90</a>
+</div>
+<script>(function(){var d=Math.ceil((new Date('2026-12-13T08:00:00-03:00')-new Date())/864e5);var e=document.getElementById('faltam');if(e&&d>0)e.textContent=' · faltam '+d+(d>1?' dias':' dia');})();</script>
 </body>
 </html>

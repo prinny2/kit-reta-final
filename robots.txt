@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prinny2.github.io/kit-reta-final/sitemap.xml
